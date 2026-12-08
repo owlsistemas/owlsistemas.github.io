@@ -8,6 +8,14 @@
       "subtitle": { "pt": "Brinquedos relaxantes", "en": "Fidget toys & relax", "es": "Juguetes relajantes" },
       "icon": "https://owlsistemas.github.io/icons/owliestoybox.png",
       "android": "com.owlgames.owliestoybox"
+    },
+    {
+      "id": "owlieskitchen",
+      "audience": "kids",
+      "name": { "pt": "Owlie's Kitchen", "en": "Owlie's Kitchen", "es": "Owlie's Kitchen" },
+      "subtitle": { "pt": "Receitas divertidas", "en": "Fun cooking recipes", "es": "Recetas divertidas" },
+      "icon": "https://owlsistemas.github.io/icons/owlieskitchen.png",
+      "android": "com.owlgames.owlieskitchen"
     }
   ]
 }
