@@ -24,6 +24,22 @@
       "subtitle": { "pt": "Desenhos para colorir", "en": "Coloring pages", "es": "Dibujos para colorear" },
       "icon": "https://owlsistemas.github.io/icons/owliescoloring.png",
       "android": "com.owlgames.owliescoloring"
+    },
+    {
+      "id": "owliesslimelab",
+      "audience": "kids",
+      "name": { "pt": "Owlie's Slime Lab", "en": "Owlie's Slime Lab", "es": "Owlie's Slime Lab" },
+      "subtitle": { "pt": "Faça o seu slime", "en": "Make your own slime", "es": "Haz tu propio slime" },
+      "icon": "https://owlsistemas.github.io/icons/owliesslimelab.png",
+      "android": "com.owlgames.owliesslimelab"
+    },
+    {
+      "id": "owliesphone",
+      "audience": "kids",
+      "name": { "pt": "Owlie's Phone", "en": "Owlie's Phone", "es": "Owlie's Phone" },
+      "subtitle": { "pt": "Celular de brinquedo", "en": "Learning toy phone", "es": "Teléfono de juguete" },
+      "icon": "https://owlsistemas.github.io/icons/owliesphone.png",
+      "android": "com.owlgames.owliesphone"
     }
   ]
 }
